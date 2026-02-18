@@ -8,7 +8,7 @@ class AzureOpenAIService:
     # AzureOpenAI clientを引数指定する
     def __init__(self, client: AzureOpenAI) -> None:
         self.client = client
-
+ 
     def getChatCompletion(self, messages, temperature, top_p):
         try:
             
@@ -18,7 +18,7 @@ class AzureOpenAIService:
                 temperature=float(temperature),
                 top_p=float(top_p)
             )
-
+ 
             return response
         except Exception as e:
             logging.error(f'🚀❌Error at getChatCompletion: {e}')
@@ -34,7 +34,7 @@ class AzureOpenAIService:
                 temperature=float(temperature),
                 top_p=float(top_p)
             )
-
+ 
             return response
         except Exception as e:
             logging.error(f'🚀❌Error at getChatCompletion: {e}')

@@ -1,6 +1,5 @@
-# CosmosDBのページアイテム用のオブジェクト
 import uuid
-
+ 
 class CosmosPageObj:
     def __init__(self, 
                  page_number: int, 
